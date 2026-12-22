@@ -1,0 +1,11 @@
+job_title,company_type,required_skills,description
+Python Developer,Software / IT,python|sql|git|pandas|numpy|api,"Build and maintain Python applications, write APIs, process data, and collaborate using version control."
+Data Analyst,Analytics / Consulting,python|sql|excel|power bi|pandas|data analysis,"Clean datasets, perform exploratory analysis, create dashboards, and communicate business insights."
+Machine Learning Engineer,AI / Technology,python|machine learning|scikit-learn|numpy|pandas|git,"Prepare data, train and evaluate machine learning models, and deploy model-powered features."
+Frontend Developer,Web Development,html|css|javascript|react|git|figma,"Develop responsive web interfaces, integrate APIs, and improve accessibility and user experience."
+Backend Developer,Software / IT,python|java|sql|docker|aws|api|git,"Design server-side services, databases, APIs, and reliable application infrastructure."
+AI / NLP Associate,Artificial Intelligence,python|machine learning|deep learning|nlp|tensorflow|pandas,"Prototype language and AI solutions, evaluate model outputs, and prepare data pipelines."
+Business Intelligence Analyst,Analytics / Enterprise,sql|excel|power bi|tableau|data analysis,"Build reports and dashboards, model business data, and explain trends to stakeholders."
+Cybersecurity Analyst,Security / IT,linux|python|cybersecurity|networking|sql,"Monitor systems, investigate security events, document risks, and support security controls."
+UI/UX Designer,Product Design,figma|ui/ux|html|css|communication,"Research user needs, create wireframes and prototypes, and work with developers on usability."
+Cloud / DevOps Associate,Cloud / Infrastructure,linux|docker|aws|azure|git|python,"Support cloud deployments, automate workflows, and monitor application infrastructure."
